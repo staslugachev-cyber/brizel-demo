@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://staslugachev-cyber.github.io/brizel-demo/sitemap.xml
