@@ -1,5 +1,5 @@
-:HL["/brizel-demo/_next/static/chunks/2civufhucc22e.css","style"]
+:HL["/brizel-demo/_next/static/chunks/0n94bm3abcztj.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(frontend)","h":112,"c":"$Q2"}]]
-0:{"b":"lYQoPvxNKwLE3vSXSDmhs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"qnSs0kfJ76EZm6f1hI995","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
