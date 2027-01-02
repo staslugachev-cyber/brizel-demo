@@ -1,8 +1,8 @@
-:HL["/brizel-demo/_next/static/chunks/455-_8vdhgbe_.css","style"]
+:HL["/brizel-demo/_next/static/chunks/2civufhucc22e.css","style"]
 :HC["/",""]
 :HL["/brizel-demo/_next/static/chunks/2pegb-prl8fep.css","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":"family","h":96,"c":"$Q4"}]]
 2:[["children",{"s":"rooms","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(frontend)","h":112,"c":"$Q2"}]]
-0:{"b":"PBZltblVl0OmE8-jYME4I","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"lYQoPvxNKwLE3vSXSDmhs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
